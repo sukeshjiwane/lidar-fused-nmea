@@ -915,6 +915,7 @@ namespace
                 set_box_line_width
             );
 
+            
             double distance = std::sqrt(
                 stats.cx * stats.cx +
                 stats.cy * stats.cy +

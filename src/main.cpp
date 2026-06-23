@@ -2698,6 +2698,7 @@ static bool addOverlapSensor(
     int current_frame_number,
     bool draw_box_mode
 )
+
 {
     std::string host = inferSensorHostFromRecordingPath(folder);
 
